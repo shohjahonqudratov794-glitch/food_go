@@ -1,0 +1,137 @@
+{
+  "resturants": [
+    {
+      "name": "Chalet ",
+      "rating": 5.0,
+      "images": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/af/98/1c/caption.jpg?w=1400&h=800&s=1",
+      "description": "Ресторан ШАЛЕ готов удивлять посетителей своим уникальным фьюжн-меню, в котором представлены свежие морепродукты, мясо, приготовленное на хоспере, свежеиспеченный хлеб, ручные шоколадные конфеты и многое другое. Отдельного внимания заслуживает богатая барная карта с напитками со всего мира.",
+      "location": "Seulskaya St",
+      "menu": [
+        {
+          "name": "Холодные закуски",
+          "price": "50$,70$",
+          "images": "https://chalettashkent.uz/thumb/2/Z-PWL2ry3zsDTI5GDWLDpA/1024r/d/norvezhskii_losos_slaboi_soli.jpg"
+        },
+        {
+          "name": "Горячие закуски",
+          "price": "50$,85$",
+          "images": "https://chalettashkent.uz/thumb/2/Lb6-AC8LrPptRTDWPRyzlg/1024r/d/krevetki_v_imbirnom_souse.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Ember & Embar",
+      "rating": 4.9,
+      "images": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/10/50/ce/ember-bar-side.jpg?w=1400&h=-1&s=1",
+      "description": "Located on the 17th floor of InterContinental Tashkent, Ember is more than just a restaurant. It's a sophisticated tribute to the art of dining, complete with stunning city views that transport you to a dreamlike state. ",
+      "location": "2 Shakhrisabz Street",
+      "menu": [
+        {
+          "name": "UNAGI | EEL",
+          "price": "125 000",
+          "images": "https://chalettashkent.uz/thumb/2/a_MAmXHM3v8a0H04oKl1tA/1024r/d/kare_yagnenka.jpg"
+        },
+        {
+          "name": "THAI HOT AND SOUR SOUP",
+          "price": "265 000",
+          "images": "https://chalettashkent.uz/thumb/2/d9grAYb3-TmAgtc3XAkVJw/1024r/d/utinoe_file_s_yagodnym_sousom_i_pryanoi_grushei.jpg"
+        }
+      ]
+    },
+       {
+      "name": "Fayz",
+      "rating": 5.0,
+      "images": "https://avatars.mds.yandex.net/get-altay/4361937/2a00000178820c833b4f44dc13b25380018c/orig",
+      "description": "Bu — uzoq safarda charchagan yuraklar uchun osoyishtalik, toliqib yetganlar uchun esa quvvat va quvonch manzili. trassasining yuragida joylashgan Fayz Choyxonasi sizni keng va zamonaviy sharoitlar, milliy urf-odatlarga xos iliqlik va beqiyos ta’mlar bilan kutib oladi.",
+      "location": "Toshkent xonabot",
+      "menu": [
+        {
+          "name": "To'y oshi",
+          "price": "40.000",
+          "images": "https://odam.uz/public/upload/media/posts/2019-11/30/inglizlar-o-zbek-milliy-taomlari-haqida-hikoya-qilishdi_1575107115-b.jpg"
+        },
+        {
+          "name": "Asarti",
+          "price": "385.000",
+          "images": "https://cdn.uza.uz/2023/10/05/06/37/feUZYIP4fxXdajnf6HI5UPrRpadswumf_front.jpeg"
+        }
+      ]
+    },
+       {
+      "name": "Dudek",
+      "rating": 3.8,
+      "images": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/e1/a3/94/caption.jpg?w=1400&h=800&s=1",
+      "description": "Fine cuisine. Tasty beer. Excellent service. Enjoy your experience in Tashkent in little island of European culture.",
+      "location": "Ulitsa Mukimiy, 42, Ташкент",
+      "menu": [
+        {
+          "name": "Steak",
+          "price": "175.000",
+          "images": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/23/b8/46/31/steak.jpg?w=1400&h=-1&s=1"
+        },
+        {
+          "name": "Lamb cutlets",
+          "price": "95.000",
+          "images": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/23/b8/40/e1/lamb-cutlets.jpg?w=1400&h=-1&s=1"
+        }
+      ]
+    },
+      {
+      "name": "Cafe 1991",
+      "rating": 4.9,
+      "images": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/26/38/88/22/caption.jpg?w=1400&h=800&s=1",
+      "description": "Ресторан с Узбекской и Ливанской кухней, в центре Ташкента, с летней террасой. Подходит для вегетарианцев так как есть отдельное вегетарианское меню.",
+      "location": "Mustakillik Street, Ташкент",
+      "menu": [
+        {
+          "name": "napaleon",
+          "price": "100.000",
+          "images": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/bd/ca/84/caption.jpg?w=1400&h=-1&s=1"
+        },
+        {
+          "name": "Эстонии Dmitri",
+          "price": "130.000",
+          "images": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/b9/1c/2e/caption.jpg?w=1100&h=-1&s=1"
+        }
+      ]
+    },
+        {
+      "name": "Forn Lebnen",
+      "rating": 4.9,
+      "images": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/8d/84/3c/more-spacious-comfortable.jpg?w=1400&h=-1&s=1",
+      "description": "We bring authentic Lebanese Cuisine with it's Lebanese Zaatar and other toppings to Uzbekistan and Central Asia. Delighted to expand the Lebanese food culture to the world, our manakish are baked in oven and surely will satisfy all food gourmet lovers.",
+      "location": "Muqimy Street 8A, Ташкент",
+      "menu": [
+        {
+          "name": "Xachapuri",
+          "price": "95.000",
+          "images": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/ce/05/c2/caption.jpg?w=1400&h=-1&s=1"
+        },
+        {
+          "name": "paxlava",
+          "price": "130.000",
+          "images": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/ff/64/2d/pistachio-baklawa.jpg?w=900&h=-1&s=1"
+        }
+      ]
+    },
+         {
+      "name": "Мясной Steak House",
+      "rating": 4.8,
+      "images": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/91/84/8a/caption.jpg?w=1400&h=800&s=1",
+      "description": "MYASNOY STEAK HOUSE — это ресторан, который приглашает вас погрузиться в мир стейков высочайшего качества. Центром внимания здесь является уникальный авторский гриль, спроектированный европейскими мастерами специально для нашего ресторана.",
+      "location": "Шота Руставели 13А",
+      "menu": [
+        {
+          "name": "gold steak",
+          "price": "695.000",
+          "images": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/91/83/03/caption.jpg?w=1400&h=-1&s=1"
+        },
+        {
+          "name": "free",
+          "price": "55.000",
+          "images": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/91/82/ed/caption.jpg?w=1400&h=-1&s=1"
+        }
+      ]
+    }
+  ]
+}
